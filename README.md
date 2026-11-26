@@ -1,4 +1,4 @@
-# tickerz-com
+# Tickerz
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tickerz-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tickerz.com/
+Tickerz provides data-driven indexes for crypto and stock assets, turning fringe data into actionable scores. Their platform aggregates market, blockchain, and economic data to generate unique trading indexes and scores, supporting licensing, settlement, and trading through venues. The service offers APIs for indices, datasets, and receipts, enabling developers to integrate real-time market insights into applications.
+
+**Areas:** Company · Finance · Crypto · Data · Indexes
+
+## Tickerz on APIs.io
+
+Everything profiled for Tickerz is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tickerz-com/](https://apis.io/providers/tickerz-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Tickerz Arena API](https://apis.io/apis/tickerz-com/tickerz-com-arena-api/) — Call the next print of an index. Points only: no money, no prizes. Graded on the number as first published.
+- [Tickerz Assets API](https://apis.io/apis/tickerz-com/tickerz-com-assets-api/) — The Assets API from Tickerz — 2 operation(s) for assets.
+- [Tickerz Changelog API](https://apis.io/apis/tickerz-com/tickerz-com-changelog-api/) — The Changelog API from Tickerz — 1 operation(s) for changelog.
+- [Tickerz Index API](https://apis.io/apis/tickerz-com/tickerz-com-index-api/) — The Tickerz Index: every index, its daily print (the Close), and the proof in Bitcoin.
+- [Tickerz Machine tier API](https://apis.io/apis/tickerz-com/tickerz-com-machine-tier-api/) — Deeper reads of the same record, built to be paid per call over x402. Closed for now: each route answers 503 with error tier_closed until the tier opens.
+- [Tickerz Questions API](https://apis.io/apis/tickerz-com/tickerz-com-questions-api/) — The referee: one on-chain attention question per crypto event, graded at 24 hours against three nulls, Tickerz included.
+- [Tickerz Receipts API](https://apis.io/apis/tickerz-com/tickerz-com-receipts-api/) — The Receipts API from Tickerz — 4 operation(s) for receipts.
+- [Tickerz Status API](https://apis.io/apis/tickerz-com/tickerz-com-status-api/) — The Status API from Tickerz — 1 operation(s) for status.
+- [Tickerz Tape API](https://apis.io/apis/tickerz-com/tickerz-com-tape-api/) — Everything Tickerz publishes, newest first.
+- [Tickerz Terminal API](https://apis.io/apis/tickerz-com/tickerz-com-terminal-api/) — The Terminal API from Tickerz — 1 operation(s) for terminal.
+- [Tickerz Webhooks API](https://apis.io/apis/tickerz-com/tickerz-com-webhooks-api/) — The Webhooks API from Tickerz — 2 operation(s) for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Tickerz Com Webhooks](https://apis.io/asyncapis/tickerz-com/tickerz-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tickerz Agentic Access](https://apis.io/agentic-access/tickerz-com/tickerz-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ChangelogResponse](https://apis.io/schemas/tickerz-com/tickerz-com-changelog-response/)
+- [CloseResponse](https://apis.io/schemas/tickerz-com/tickerz-com-close-response/)
+- [IndexDetailResponse](https://apis.io/schemas/tickerz-com/tickerz-com-index-detail-response/)
+- [ListingKit](https://apis.io/schemas/tickerz-com/tickerz-com-listing-kit/)
+- [ReceiptProof](https://apis.io/schemas/tickerz-com/tickerz-com-receipt-proof/)
+- [StatusResponse](https://apis.io/schemas/tickerz-com/tickerz-com-status-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tickerz Com Context](https://apis.io/jsonld/tickerz-com/tickerz-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tickerz API Rules](https://apis.io/rules/tickerz-com/tickerz-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tickerz Domain Security](https://apis.io/security/tickerz-com/tickerz-com-domain-security/)
+- [Tickerz Vulnerability Disclosure](https://apis.io/security/tickerz-com/tickerz-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tickerz Plans Pricing](https://apis.io/plans/tickerz-com/tickerz-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tickerz.com/)
+- [Documentation](https://tickerz.com/docs)
+- [API reference](https://tickerz.com/changelog)
+- [Pricing](https://tickerz.com/pricing)
+- [Trust centre](https://tickerz.com/trust)
+- [Terms of service](https://tickerz.com/terms)
+- [Privacy policy](https://tickerz.com/privacy)
+- [GitHub](https://github.com/tickerzhq)
+- [Status](https://tickerz.com/status)
+
+## API Evangelist rating
+
+**Kin Score 57.7** — strong · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.6 |
+| Contract quality | 65.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 47.2 |
+
+**Agent readiness 44.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tickerz-com/](https://apis.io/providers/tickerz-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tickerz: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tickerz-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
